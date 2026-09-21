@@ -1,0 +1,109 @@
+body {
+  margin: 0;
+  background: #14181f;
+  color: #f4f2ed;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.app {
+  max-width: 640px;
+  margin: 48px auto;
+  padding: 0 20px 64px;
+}
+
+h1 {
+  font-weight: 500;
+}
+
+.field {
+  margin-top: 20px;
+}
+
+label {
+  display: block;
+  font-size: 13.5px;
+  color: #9aa1b0;
+  margin-bottom: 8px;
+}
+
+textarea,
+select {
+  width: 100%;
+  background: #1c222c;
+  border: 1px solid #2a3140;
+  border-radius: 10px;
+  color: #f4f2ed;
+  font-size: 15px;
+  padding: 12px;
+}
+
+textarea {
+  min-height: 130px;
+  resize: vertical;
+}
+
+.meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12.5px;
+  color: #9aa1b0;
+  margin-top: 6px;
+}
+
+.meta .over {
+  color: #d9634f;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+button,
+.btn-secondary {
+  font-size: 15px;
+  border-radius: 10px;
+  padding: 12px 20px;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn-primary {
+  background: #e8a33d;
+  color: #1a1204;
+  flex: 1;
+}
+
+.btn-primary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-secondary {
+  background: transparent;
+  color: #f4f2ed;
+  border: 1px solid #384154;
+}
+
+.error {
+  margin-top: 16px;
+  padding: 12px 14px;
+  background: rgba(217, 99, 79, 0.12);
+  border: 1px solid rgba(217, 99, 79, 0.4);
+  border-radius: 10px;
+  color: #f1b4a8;
+  font-size: 14px;
+}
+
+.panel {
+  margin-top: 24px;
+}
